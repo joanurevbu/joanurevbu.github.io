@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joanurevbu.github.io/sitemap.xml
